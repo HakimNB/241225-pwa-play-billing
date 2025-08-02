@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "dynasty-teapot-sample",
+    "site": "dynasty-teapot-pcnativesdk",
     "public": "src",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "rewrites": [

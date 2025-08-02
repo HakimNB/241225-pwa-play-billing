@@ -2,11 +2,11 @@
   "name": "Web Play Billing Sample App",
   "short_name": "Web Play Billing",
   "description": "Web billing sample",
-  "android_package_name": "com.dynasty.pconlygame",
+  "android_package_name": "com.dynasty.pcnativesdk",
   "prefer_related_applications": true,
   "related_applications": [
     {
-      "id": "com.dynasty.pconlygame",
+      "id": "com.dynasty.pcnativesdk",
       "platform": "chromeos_play"
     }
   ],

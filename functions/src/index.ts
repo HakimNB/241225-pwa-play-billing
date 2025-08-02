@@ -190,6 +190,7 @@ app.get('/getPurchases', async (request: functions.Request, response: functions.
 app.get('/getSkuDetails', async (request: functions.Request, response: functions.Response) => {
   functions.logger.debug('Get SKU Details');
   // curl -X GET "https://dynasty-teapot-sample.web.app/api/getSkuDetails?one=hello&two=world"
+  // curl -X GET "https://dynasty-teapot-pcnativesdk.web.app/api/getSkuDetails?one=hello&two=world"
   functions.logger.debug('query: ' + JSON.stringify(request.query)); // query: {"one":"hello","two":"world"}
   functions.logger.debug('params: ' + JSON.stringify(request.params)); // {}
   functions.logger.debug('body: ' + JSON.stringify(request.body)); // {}
@@ -213,6 +214,7 @@ app.get('/getSkuDetails', async (request: functions.Request, response: functions
 app.post('/postSkuDetails', async (request: functions.Request, response: functions.Response) => {
   functions.logger.debug('Get SKU Details');
   // curl -X POST "https://dynasty-teapot-sample.web.app/api/postSkuDetails" -H 'Content-Type: application/json' -d '{"key1":"value1", "key2":"value2"}
+  // curl -X POST "https://dynasty-teapot-pcnativesdk.web.app/api/postSkuDetails" -H 'Content-Type: application/json' -d '{"key1":"value1", "key2":"value2"}
   functions.logger.debug('body: ' + JSON.stringify(request.body)); // body: {"key1":"value1", "key2":"value2"}
   const userAccessToken = request.body.userAccessToken;
   functions.logger.debug('userAccessToken: ' + userAccessToken);
